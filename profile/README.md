@@ -1,7 +1,7 @@
 # PayFlow
 
-Payment processing paltform implementing transactional outbox, idempotent 
-Kafka consumers, and double-entry ledger. Designed with patterns that solve real failure 
+Payment processing platform implementing transactional outbox, idempotent 
+Kafka consumers, and a double-entry ledger. Designed with patterns that solve real failure 
 modes in financial systems.
 
 ## What it demonstrates
