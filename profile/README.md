@@ -35,4 +35,4 @@ Redis 8 · TimescaleDB · Micrometer · Testcontainers · GitHub Actions ·
 SonarCloud
 
 ## Built by
-LakiiDev — CS student at TVZ Zagreb
+[LakiiDev](https://github.com/lakiidev)
