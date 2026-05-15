@@ -1,8 +1,9 @@
-# PayFlow
+# PayFlow ![CI](https://github.com/Payflow-Organization/payflow-backend/actions/workflows/ci.yml/badge.svg) [![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=lakiidev_payflow&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=lakiidev_payflow) [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=lakiidev_payflow&metric=coverage)](https://sonarcloud.io/summary/new_code?id=lakiidev_payflow) [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=lakiidev_payflow&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=lakiidev_payflow) [![Technical Debt](https://sonarcloud.io/api/project_badges/measure?project=lakiidev_payflow&metric=sqale_index)](https://sonarcloud.io/summary/new_code?id=lakiidev_payflow)
 
 Payment processing platform implementing transactional outbox, idempotent 
 Kafka consumers, and a double-entry ledger. Designed with patterns that solve real failure 
 modes in financial systems.
+
 
 ## What it demonstrates
 - **Dual-write elimination** via transactional outbox pattern
